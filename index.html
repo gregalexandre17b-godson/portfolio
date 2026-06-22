@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greg Agnoug | Portfolio Éditorial & Constellations</title>
+    <meta name="description" content="Portfolio haut de gamme de Greg Agnoug, Développeur FullStack, Marketeur Digital et Community Manager. Une expérience immersive monochrome et 3D.">
+    <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Minimalist Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor">
+        <span class="cursor-text"></span>
+    </div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- 3D Constellations Background Canvas -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                GREG<span>AGNOUG</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">Histoire</a>
+                <a href="#skills" class="nav-link">Savoir-faire</a>
+                <a href="#services" class="nav-link">Expertises</a>
+                <a href="#experience" class="nav-link">Parcours</a>
+                <a href="#projects" class="nav-link">Journal</a>
+                <a href="#contact" class="nav-btn">Entrer en contact</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav">
+        <a href="#about" class="mobile-link">Histoire</a>
+        <a href="#skills" class="mobile-link">Savoir-faire</a>
+        <a href="#services" class="mobile-link">Expertises</a>
+        <a href="#experience" class="mobile-link">Parcours</a>
+        <a href="#projects" class="mobile-link">Journal</a>
+        <a href="#contact" class="mobile-link mobile-btn">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <span class="hero-tag">CONCEPTEUR & STRATÈGE</span>
+            <h1 class="hero-title">
+                GREG AGNOUG
+            </h1>
+            <h2 class="hero-subtitle">
+                <span class="typing-text">Développeur FullStack</span>
+            </h2>
+            <p class="hero-description">
+                À la convergence du développement haut de gamme et du marketing de standing. Une approche éditoriale pour des solutions web et mobiles élégantes, fluides et performantes.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">Feuilleter le journal</a>
+                <a href="#contact" class="btn-secondary">Échanger</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Défiler pour explorer</span>
+        </div>
+    </section>
+
+    <!-- About Section (Histoire) -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="01 / PROFIL">L'Histoire</h2>
+            <div class="about-grid">
+                <!-- Left: Profile card -->
+                <div class="about-card glass-panel tilt-element">
+                    <div class="profile-image-container">
+                        <img src="assets/profile.jpg" alt="Greg Agnoug" class="profile-img">
+                    </div>
+                    <div class="profile-info">
+                        <h3>Agnoug A Dang Greg A. V.</h3>
+                        <p class="role-tag">Créateur Digital / Informaticien</p>
+                        <ul class="personal-details">
+                            <li><i data-lucide="calendar"></i> Né le 13 janvier 2001 (France)</li>
+                            <li><i data-lucide="map-pin"></i> Bastos, Yaoundé, Cameroun</li>
+                            <li><i data-lucide="globe"></i> Français, Anglais, Espagnol</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Right: Bio & Education -->
+                <div class="about-bio-container">
+                    <div class="glass-panel bio-card">
+                        <h3>Philosophie éditoriale</h3>
+                        <p>
+                            Bercé dès mon enfance en France par l’émergence technologique, je me suis passionné pour l'informatique et le monde des affaires. Aujourd’hui, grâce à cette double sensibilité, j'accompagne les entreprises sur l'intégralité du cycle numérique : de la programmation d'architectures fiables au déploiement de stratégies de croissance numérique.
+                        </p>
+                        <p>
+                            Chaque projet est traité comme une œuvre éditoriale : minimalisme visuel, rigueur technique et clarté du message. Je place la réussite commerciale de mes clients au centre de mes priorités.
+                        </p>
+                    </div>
+
+                    <div class="glass-panel education-card">
+                        <h3><i data-lucide="graduation-cap"></i> Parcours Académique</h3>
+                        <div class="timeline-edu">
+                            <div class="edu-item">
+                                <span class="edu-date">2022 - 2025</span>
+                                <h4>Licence en Informatique</h4>
+                                <p>Université Protestante d'Afrique Centrale (ISTAG)</p>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-date">2025</span>
+                                <h4>BTS en Marketing-Commerce-Vente</h4>
+                                <p>Spécialisation Infographie, Montage Vidéo & Communication</p>
+                            </div>
+                            <div class="edu-item">
+                                <span class="edu-date">2019</span>
+                                <h4>Baccalauréat Scientifique 'D'</h4>
+                                <p>Collège Bénigna d'Etoudi</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="02 / COMPÉTENCES">Savoir-faire</h2>
+            <div class="skills-grid">
+                <div class="skills-column glass-panel">
+                    <h3>Technique & Code</h3>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Développement Mobile (Flutter, Dart)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%; --glow-color: #ffffff;"></div></div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Ingénierie Web (React, HTML5, CSS3, JavaScript)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%; --glow-color: #ffffff;"></div></div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Conception d'Interfaces & UX (Figma)</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 92%; --glow-color: #ffffff;"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-column glass-panel">
+                    <h3>Stratégie & Visuel</h3>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Marketing Digital & Campagnes</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 95%; --glow-color: #8c8c8c;"></div></div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Création Visuelle (Photoshop, Canva, Illustrator)</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 90%; --glow-color: #8c8c8c;"></div></div>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-info">
+                            <span>Montage Vidéo & Community Management</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar"><div class="skill-fill" style="width: 95%; --glow-color: #8c8c8c;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="03 / OFFRES">Champs d'intervention</h2>
+            <div class="services-grid">
+                <div class="service-card glass-panel tilt-element">
+                    <div class="service-icon"><i data-lucide="smartphone"></i></div>
+                    <h3>Applications Web & Mobiles</h3>
+                    <p>Développement d'outils digitaux fluides sous Flutter et React. Interfaces réactives, animations soignées et parcours utilisateur sans couture.</p>
+                </div>
+                <div class="service-card glass-panel tilt-element">
+                    <div class="service-icon"><i data-lucide="eye"></i></div>
+                    <h3>Identité Visuelle & Design</h3>
+                    <p>Création de chartes graphiques de standing, logos, affiches et maquettes Figma à haute identité créative.</p>
+                </div>
+                <div class="service-card glass-panel tilt-element">
+                    <div class="service-icon"><i data-lucide="bar-chart-2"></i></div>
+                    <h3>Croissance & Marketing</h3>
+                    <p>Conception de tunnels d'acquisition, lancements de campagnes et stratégies d'engagement pour stimuler votre chiffre d'affaires.</p>
+                </div>
+                <div class="service-card glass-panel tilt-element">
+                    <div class="service-icon"><i data-lucide="play-circle"></i></div>
+                    <h3>Contenu & Réseaux Sociaux</h3>
+                    <p>Production vidéo, écriture de scénarios et gestion de communautés pour asseoir votre autorité sur vos canaux de communication.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiences Section -->
+    <section id="experience" class="experience-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="04 / EXPÉRIENCE">Parcours Professionnel</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <span class="timeline-date">Septembre 2025 - Présent</span>
+                            <h3>Développeur FullStack Web & Mobile</h3>
+                            <span class="timeline-company">RochExpress, Belgique</span>
+                        </div>
+                        <p class="timeline-desc">Développement d'une plateforme de livraison peer-to-peer (P2P).</p>
+                        <ul class="exp-details">
+                            <li>Rédaction de cahiers des charges fonctionnels.</li>
+                            <li>Création de maquettes UI/UX réactives.</li>
+                            <li>Développement de l'application mobile en Dart/Flutter.</li>
+                            <li>Développement du site web d'administration de colis.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <span class="timeline-date">Janvier 2024 - Présent</span>
+                            <h3>Créateur de Visuels & Monteur Vidéo</h3>
+                            <span class="timeline-company">Freelance</span>
+                        </div>
+                        <p class="timeline-desc">Accompagnement de marques artistiques et sportives (Nippon Karate, Ovacom Agency, KBT PROD).</p>
+                        <ul class="exp-details">
+                            <li>Direction artistique et création de logos et affiches commerciales.</li>
+                            <li>Tournage et montage de capsules vidéos à fort impact.</li>
+                            <li>Élaboration d'univers graphiques et branding sur-mesure.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <span class="timeline-date">12 Janvier - 22 Janvier 2026</span>
+                            <h3>Chargé de Marketing Digital & Médias</h3>
+                            <span class="timeline-company">MAMA HOLDING, Yaoundé</span>
+                        </div>
+                        <ul class="exp-details">
+                            <li>Programmation éditoriale bimensuelle multi-plateformes.</li>
+                            <li>Création de visuels publicitaires et flyers.</li>
+                            <li>Optimisations fonctionnelles du site internet.</li>
+                            <li>Préparation et pilotage d'une campagne de marketing digital.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <div class="timeline-header">
+                            <span class="timeline-date">Janvier 2016 - Présent</span>
+                            <h3>Community Manager Freelance</h3>
+                            <span class="timeline-company">Divers Clients</span>
+                        </div>
+                        <p class="timeline-desc">Gestion d'image pour le Parti Écologique, clubs sportifs, et agences médias.</p>
+                        <ul class="exp-details">
+                            <li>Couverture en direct de meetings et d'événements officiels.</li>
+                            <li>Création de contenus textuels et albums photos d'engagement.</li>
+                            <li>Montage de mini-films rétrospectifs à haute viralité.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section (Journal de Création) -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="05 / JOURNAL">Journal de Création</h2>
+            <p class="journal-intro">Cliquez sur une réalisation pour ouvrir ses pages de notes et ses maquettes de manière interactive.</p>
+            
+            <div class="projects-grid journal-grid">
+                <!-- Project 1 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="rochexpress-mobile">
+                    <div class="journal-num">01 / MOB</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_3_2.png" alt="RochExpress Mobile Layout" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">FLUTTER / MOBILE</span>
+                        <h3>RochExpress Mobile</h3>
+                        <p class="project-summary">Application mobile de gestion et de suivi de colis en temps réel.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="francise-shop">
+                    <div class="journal-num">02 / WEB</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/francis_shop.png" alt="Francis Shop Web" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">REACT / BOUTIQUE EN LIGNE</span>
+                        <h3>Francis Shop Web</h3>
+                        <p class="project-summary">Boutique en ligne minimaliste d'appareils électroménagers haut de gamme.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="coti">
+                    <div class="journal-num">03 / APP</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_5_1.png" alt="COTI Tontine Digitale" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">UI/UX / FIGMA</span>
+                        <h3>COTI — Tontine Digitale</h3>
+                        <p class="project-summary">Épargne communautaire moderne : portefeuille, cotisations et statistiques en temps réel.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="smrt">
+                    <div class="journal-num">04 / APP</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_7_1.png" alt="SMRT Super App" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">UI/UX / FIGMA</span>
+                        <h3>SMRT — Super App</h3>
+                        <p class="project-summary">Logements, restaurants, marketplace, vols et VTC réunis dans une seule application.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="carbemia">
+                    <div class="journal-num">05 / APP</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_11_1.png" alt="CarbEmia" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">FLUTTER / IA OCR</span>
+                        <h3>CarbEmia</h3>
+                        <p class="project-summary">Digitalisation des bons de carburant papier au Cameroun, scan et vérification par IA.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="solstice">
+                    <div class="journal-num">06 / WEB</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_12_1.png" alt="Solstice Festival" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">WEB DESIGN</span>
+                        <h3>Solstice Festival</h3>
+                        <p class="project-summary">Site événementiel immersif pour un festival de musique : line-up, billetterie et programme.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card glass-panel tilt-element journal-page-card" data-project="conception-graphique">
+                    <div class="journal-num">07 / CRÉA</div>
+                    <div class="project-img-wrapper">
+                        <img src="assets/extracted_portfolio/page_14_1.jpeg" alt="Conceptions Graphiques" class="project-img">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-tech">PHOTOSHOP / FIGMA / CANVA</span>
+                        <h3>Designs Publicitaires & Flyers</h3>
+                        <p class="project-summary">Collection d'affiches publicitaires, flyers et identités de marques.</p>
+                        <span class="read-more-btn">Ouvrir les notes →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Journal Overlays (Drawers) -->
+    <div class="journal-drawer" id="drawer-rochexpress-mobile">
+        <div class="drawer-header">
+            <span class="drawer-num">01 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>RochExpress Mobile</h2>
+                    <p class="lead">Application de gestion de colis (Flutter, 2025)</p>
+                    <p>Développement de l'interface mobile pour la plateforme collaborative RochExpress. Le design repose sur un tableau de bord intuitif permettant le suivi géographique, l'enregistrement des expéditions et la facturation directe.</p>
+                    <p>L'utilisation de Flutter permet une fluidité 60 FPS sur iOS et Android, avec des transitions élégantes entre les étapes d'expédition.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_4_1.png" alt="RochExpress screen 1">
+                        <span>Écran d'accueil & Profil</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_4_2.png" alt="RochExpress screen 2">
+                        <span>Suivi et colis en cours</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_4_3.png" alt="RochExpress screen 3">
+                        <span>Formulaire d'expédition</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_4_4.png" alt="RochExpress screen 4">
+                        <span>Interface livreur</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_3_1.jpeg" alt="RochExpress première itération">
+                        <span>Première itération graphique (2025)</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/rochexpress_mobile.png" alt="RochExpress concept render">
+                        <span>Exploration visuelle — tracking en temps réel</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-francise-shop">
+        <div class="drawer-header">
+            <span class="drawer-num">02 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>Francis Shop Web</h2>
+                    <p class="lead">E-commerce d'électroménager (React, HTML/CSS/JS, 2025)</p>
+                    <p>Conception d'une boutique en ligne haut de gamme. Le projet élimine les fioritures inutiles pour se concentrer sur les détails du produit : photographies grand format, fiches techniques claires et panier accessible en un clic.</p>
+                    <p>L'esthétique épurée gris/blanc renforce le positionnement haut de gamme des appareils présentés.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/francis_shop.png" alt="Francis Shop Layout">
+                        <span>Page d'accueil de la boutique</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-coti">
+        <div class="drawer-header">
+            <span class="drawer-num">03 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>COTI — Tontine Digitale</h2>
+                    <p class="lead">Épargne communautaire réinventée (Figma, UI/UX)</p>
+                    <p>Conception d'une application de tontine moderne : un mode d'épargne collectif ancestral porté par une interface sombre, rassurante et minutieusement hiérarchisée.</p>
+                    <p>Portefeuille, méthodes de paiement, objectifs d'épargne et notifications de groupe cohabitent dans un parcours fluide pensé pour la confiance entre membres.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_5_1.png" alt="COTI onboarding">
+                        <span>Écran d'accueil — La tontine réinventée</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_6_1.png" alt="COTI portefeuille">
+                        <span>Portefeuille et transactions</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_6_3.png" alt="COTI notifications">
+                        <span>Centre de notifications</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_9_2.png" alt="COTI statistiques">
+                        <span>Statistiques d'épargne et flux financier</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-smrt">
+        <div class="drawer-header">
+            <span class="drawer-num">04 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>SMRT — Super App</h2>
+                    <p class="lead">Tout en un : logements, restaurants, marketplace, vols (Figma, UI/UX)</p>
+                    <p>Une seule application pour réserver un chauffeur, un logement, un vol ou un produit. La navigation par cartes superposées en écran d'accueil illustre la promesse "tout en un" dès la première interaction.</p>
+                    <p>Chaque module (VTC, marketplace, voyages, paiement) conserve une identité visuelle cohérente, avec un système de paiement mobile money intégré pour le marché local.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_7_1.png" alt="SMRT onboarding">
+                        <span>Écran d'accueil — Tout en un</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_8_1.png" alt="SMRT VTC">
+                        <span>Chauffeurs disponibles</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_8_2.png" alt="SMRT marketplace">
+                        <span>Logements, marketplace et vols</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_8_3.png" alt="SMRT paiement">
+                        <span>Moyens de paiement mobile money</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-carbemia">
+        <div class="drawer-header">
+            <span class="drawer-num">05 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>CarbEmia</h2>
+                    <p class="lead">Digitalisation des bons de carburant papier au Cameroun (Flutter Android)</p>
+                    <p>Maquette de démonstration implémentant la logique complète d'une application mobile pensée pour le terrain camerounais : caméra et OCR intelligent pour décoder instantanément un bon papier, contrôle anti-fraude, et fonctionnement hors-ligne en zone blanche.</p>
+                    <p>Pensée pour trois profils (pompiste, chauffeur, administrateur), l'application restitue un journal d'opérations clair pour chaque bon scanné et vérifié.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_11_1.png" alt="CarbEmia accueil">
+                        <span>Tableau de bord pompiste</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_11_2.png" alt="CarbEmia scan">
+                        <span>Analyse OCR du bon papier</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_11_4.png" alt="CarbEmia journal">
+                        <span>Journal d'opération et historique</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-solstice">
+        <div class="drawer-header">
+            <span class="drawer-num">06 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>Solstice Festival</h2>
+                    <p class="lead">Site événementiel immersif (Web Design)</p>
+                    <p>Conception d'un site vitrine pour un festival de musique électronique : grande typographie serif, ciel désertique au crépuscule et palette chaude pour installer une ambiance immersive dès l'arrivée.</p>
+                    <p>Line-up, horaires par scène et billetterie sont organisés dans une hiérarchie claire pour guider le visiteur jusqu'à l'achat de son billet.</p>
+                </div>
+                <div class="editorial-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_12_1.png" alt="Solstice hero">
+                        <span>Page d'accueil — Experience the Future of Music</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_13_1.png" alt="Solstice lineup">
+                        <span>Line-up 2026</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_13_3.png" alt="Solstice schedule">
+                        <span>Horaires par scène</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="journal-drawer" id="drawer-conception-graphique">
+        <div class="drawer-header">
+            <span class="drawer-num">07 / NOTE DE CRÉATION</span>
+            <button class="close-drawer-btn"><i data-lucide="x"></i> Fermer</button>
+        </div>
+        <div class="drawer-body">
+            <div class="drawer-editorial-grid">
+                <div class="editorial-text">
+                    <h2>Designs Publicitaires</h2>
+                    <p class="lead">Direction Artistique & Flyers (Canva, Photoshop, 2026)</p>
+                    <p>Sélection d'affiches créatives pour des événements, campagnes promotionnelles et lancements de produits — Ovacom Agency, Orange, Nippon Funakoshi Karaté-Do, Victory Church.</p>
+                    <p>Mon travail intègre des typographies fortes, un équilibre méticuleux des espaces vides et des retouches d'images soignées pour capter le regard en une fraction de seconde.</p>
+                </div>
+                <div class="editorial-gallery lookbook-gallery">
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_14_1.jpeg" alt="Design 1">
+                        <span>Affiche Événementielle</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_14_2.jpeg" alt="Design 2">
+                        <span>Flyer Promotionnel</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_14_3.jpeg" alt="Design 3">
+                        <span>Campagne Ovacom Agency</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_15_1.jpeg" alt="Design 4">
+                        <span>Identité Visuelle</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_15_2.jpeg" alt="Design 5">
+                        <span>Affiche Nippon Funakoshi Karaté-Do</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_15_3.jpeg" alt="Design 6">
+                        <span>Poster Corporate</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_16_1.jpeg" alt="Design 7">
+                        <span>Campagne Orange</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_16_2.jpeg" alt="Design 8">
+                        <span>Campagne Digitale</span>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/extracted_portfolio/page_16_3.jpeg" alt="Design 9">
+                        <span>Affiche Victory Church</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Collab Section -->
+    <section id="tarifs" class="tarifs-section">
+        <div class="section-container">
+            <div class="tarifs-wrapper glass-panel">
+                <div class="tarifs-content">
+                    <h2>Initier une Collaboration</h2>
+                    <p>
+                        Chaque mission fait l'objet d'un diagnostic préliminaire pour aligner parfaitement mes compétences techniques et marketing avec vos objectifs de chiffre d'affaires. 
+                    </p>
+                    <div class="dispo-tags">
+                        <span class="tag"><i data-lucide="circle"></i> Freelance</span>
+                        <span class="tag"><i data-lucide="circle"></i> Temps Plein</span>
+                        <span class="tag"><i data-lucide="circle"></i> Temps Partiel</span>
+                    </div>
+                </div>
+                <div class="tarifs-badge">
+                    <span class="badge-title">Statut actuel</span>
+                    <span class="badge-status">DISPONIBLE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <h2 class="section-title" data-title="06 / CONTACT">Échangeons</h2>
+            <div class="contact-grid">
+                <!-- Info cards -->
+                <div class="contact-info-panel">
+                    <div class="contact-item glass-panel">
+                        <div class="contact-icon"><i data-lucide="mail"></i></div>
+                        <div>
+                            <h4>Adresse électronique</h4>
+                            <p><a href="mailto:gregalexandre17b@gmail.com">gregalexandre17b@gmail.com</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item glass-panel">
+                        <div class="contact-icon"><i data-lucide="phone"></i></div>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+237691637020">+237 691 637 020</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item glass-panel">
+                        <div class="contact-icon"><i data-lucide="video"></i></div>
+                        <div>
+                            <h4>Réseaux Sociaux</h4>
+                            <p><a href="https://www.tiktok.com/@gregalexandreakaspace" target="_blank" rel="noopener noreferrer">TikTok @gregalexandreakaspace</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="contact-form-panel glass-panel">
+                    <form id="contact-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="text" id="name" required placeholder=" ">
+                                <label for="name">Votre Nom</label>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" required placeholder=" ">
+                                <label for="email">Votre Adresse Mail</label>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <input type="text" id="subject" required placeholder=" ">
+                            <label for="subject">Objet de votre demande</label>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" required rows="5" placeholder=" "></textarea>
+                            <label for="message">Détails du projet</label>
+                        </div>
+                        <button type="submit" class="btn-submit">
+                            <span>Envoyer la demande</span>
+                            <i data-lucide="arrow-up-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Agnoug Greg A. V. Tous droits réservés. Design Éditorial 3D.</p>
+            <div class="social-links">
+                <a href="https://www.tiktok.com/@gregalexandreakaspace" target="_blank" rel="noopener"><i data-lucide="video"></i></a>
+                <a href="mailto:gregalexandre17b@gmail.com"><i data-lucide="mail"></i></a>
+                <a href="tel:+237691637020"><i data-lucide="phone"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>
